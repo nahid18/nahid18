@@ -2,7 +2,7 @@ hi there 👋
 
 - ⚡ PhD student at USC
 - 📖 biochem and mol bio background
-- 💻 programming, soccer, cats
+- 💻 programming, photography, soccer, cats
 - 📫 contact: dm me on x ([@abdnahid_](https://x.com/@abdnahid_))
 
 
